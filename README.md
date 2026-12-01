@@ -30,7 +30,7 @@
 
 ## Marcin Grygiel aka First Ever
 
-**IT Architect | Engineer | Consultant | Problem Solver**
+**IT Architect | Engineer | Strategic Consultant | Problem Solver**
 
 <div align="left">
 
