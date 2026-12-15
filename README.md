@@ -179,10 +179,11 @@ I specialize in Windows deployment, driver automation, hardware compatibility, M
 
 <table width="100%" border="0" cellpadding="0" cellspacing="0" style="border: none; border-collapse: collapse;">
     <!-- Strata AVX Installer (2026) -->
+  
   <tr>
     <td width="30%" style="border: none; vertical-align: top; padding: 0px 0;">
       <a href="https://github.com/FirstEverTech/Strata-AVX-Installer">
-        <img src="https://github.com/user-attachments/assets/29a3baf8-b630-4e50-8cce-e778f297628c" style="width: 100%; max-width: 100%;" alt="Strata AVX Installer">
+        <img src="https://github.com/user-attachments/assets/d5a86284-9a97-44ee-a6a3-1d70cd276789" style="width: 100%; max-width: 100%;" alt="Strata AVX Installer">
       </a>
     </td>
     <td width="70%" style="border: none; vertical-align: top; padding: 0px 0;">
