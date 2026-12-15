@@ -80,7 +80,7 @@ The official Strata engine needs AVX2, so I built an installer for older CPUs th
 
 ### 🆕 Intel Chipset Device Software: Arrow Lake – New Intel Chipset INF (10.1.57.6)
 
-A new version of `ArrowLakeSystem.inf` (10.1.57.6), together with its corresponding catalog file (`arrowlake.cat`), is available in an HP SoftPaq package. It is not yet included in Intel's official **Intel Chipset Device Software** installer and will be added to **Universal Intel Chipset Device Updater** once Intel incorporates it into its official distribution.
+A new version of `ArrowLakeSystem.inf` (10.1.57.6), together with its corresponding catalog file (`arrowlake.cat`), is available in an HP SoftPaq package. It is not yet included in Intel's official **Intel Chipset Device Software** installer and will be added to [**Universal Intel Chipset Device Updater**](https://github.com/FirstEverTech/Universal-Intel-Chipset-Updater) once Intel incorporates it into its official distribution.
 
 **In the meantime, Arrow Lake users can obtain the INF independently:**
 
