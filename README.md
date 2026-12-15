@@ -78,6 +78,20 @@ The official Strata engine needs AVX2, so I built an installer for older CPUs th
 
 [![Strata AVX Installer - speed vs context window](https://github.com/user-attachments/assets/29a3baf8-b630-4e50-8cce-e778f297628c)](https://github.com/FirstEverTech/Strata-AVX-Installer)
 
+### 🆕 Intel Chipset Device Software: Arrow Lake – New Intel Chipset INF (10.1.57.6)
+
+A new version of `ArrowLakeSystem.inf` (10.1.57.6), together with its corresponding catalog file (`arrowlake.cat`), is available in an HP SoftPaq package. It is not yet included in Intel's official **Intel Chipset Device Software** installer and will be added to **Universal Intel Chipset Device Updater** once Intel incorporates it into its official distribution.
+
+**In the meantime, Arrow Lake users can obtain the INF independently:**
+
+- **HP SoftPaq installer:** [sp175361.exe](https://ftp.ext.hp.com/pub/softpaq/sp175001-175500/sp175361.exe) – contains `ArrowLakeSystem.inf` and `arrowlake.cat`.
+- **Standalone CAB package:** Also available independently of the HP installer.
+- **Microsoft Update Catalog:** [Search for version 10.1.57.6](https://www.catalog.update.microsoft.com/Search.aspx?q=10.1.57.6).
+
+In general, Arrow Lake systems should receive this INF automatically through Windows Update. If it is not installed automatically, the Microsoft Update Catalog provides a direct download without requiring any third-party installer.
+
+*The Universal Intel Chipset Device Updater will include this INF as soon as Intel makes it available through its official chipset software distribution.*
+
 ### 🆕 21/11/2026 - New Christmas 4K wallpapers in Universal Windows Wallpaper Changer
 
 In addition to free wallpapers selected with a filter from various online services, my tool now also includes my own wallpapers. I'm pleased to announce a new series of 11 Christmas-themed photos in 4K quality and PNG format, taken in a British pub. You can also use the filter to search for photos by phrase (1-3 words), e.g. Christmas, Tree, Decoration, Lights, English, Pub. I will add more photos from other locations in the future. 👉 [Link](https://github.com/FirstEverTech/Universal-Windows-Wallpaper-Changer)
