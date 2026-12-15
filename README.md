@@ -178,6 +178,18 @@ I specialize in Windows deployment, driver automation, hardware compatibility, M
 > Every project below shows a different face of my "orchestra" ability. Click the image to see the full story.
 
 <table width="100%" border="0" cellpadding="0" cellspacing="0" style="border: none; border-collapse: collapse;">
+    <!-- Strata AVX Installer (2026) -->
+  <tr>
+    <td width="30%" style="border: none; vertical-align: top; padding: 0px 0;">
+      <a href="https://github.com/FirstEverTech/Strata-AVX-Installer">
+        <img src="https://github.com/user-attachments/assets/29a3baf8-b630-4e50-8cce-e778f297628c" style="width: 100%; max-width: 100%;" alt="Strata AVX Installer">
+      </a>
+    </td>
+    <td width="70%" style="border: none; vertical-align: top; padding: 0px 0;">
+      <strong>Strata AVX Installer (2026)</strong><br>
+      Built a Windows installer that runs a 35B-parameter LLM locally on CPUs that have AVX but not AVX2. The official Strata engine requires AVX2, so my script compiles it for AVX + NVIDIA CUDA, downloads and prepares the models and adds a tray menu with a built-in benchmark and one-click updates. On my 2013 Xeon with an RTX 4070 Ti, Qwen4-35B-A3B generates about 125 tokens/s at 64K context, and still 39 tokens/s at 1M.
+    </td>
+  </tr>
     <!-- Universal Windows Wallpaper Changer (2026) -->
   <tr>
     <td width="30%" style="border: none; vertical-align: top; padding: 0px 0;">
