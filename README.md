@@ -72,6 +72,12 @@ Based at [**FirstEver Technology**](https://www.firstever.tech/), I help small a
 
 <sub>Short updates from the workshop — newest first.</sub>
 
+### 🆕 15/12/2026 - New project: Strata AVX Installer - a 35B LLM on a 13-year-old CPU
+
+The official Strata engine needs AVX2, so I built an installer for older CPUs that only have AVX. One script compiles the engine for AVX + NVIDIA CUDA, downloads the models, creates desktop shortcuts and adds a tray menu with a built-in benchmark and one-click updates. On my 2013 Xeon E5-1680 v2 with an RTX 4070 Ti, Qwen4-35B-A3B generates about 125 tokens/s at 64K context and 111 tokens/s at 256K; even a 1M-token context still runs at 39 tokens/s. The full measurements are in the README. 👉 [Link](https://github.com/FirstEverTech/Strata-AVX-Installer)
+
+[![Strata AVX Installer - speed vs context window](https://github.com/user-attachments/assets/29a3baf8-b630-4e50-8cce-e778f297628c)](https://github.com/FirstEverTech/Strata-AVX-Installer)
+
 ### 🆕 21/11/2026 - New Christmas 4K wallpapers in Universal Windows Wallpaper Changer
 
 In addition to free wallpapers selected with a filter from various online services, my tool now also includes my own wallpapers. I'm pleased to announce a new series of 11 Christmas-themed photos in 4K quality and PNG format, taken in a British pub. You can also use the filter to search for photos by phrase (1-3 words), e.g. Christmas, Tree, Decoration, Lights, English, Pub. I will add more photos from other locations in the future. 👉 [Link](https://github.com/FirstEverTech/Universal-Windows-Wallpaper-Changer)
