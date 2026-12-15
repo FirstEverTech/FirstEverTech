@@ -74,7 +74,7 @@ Based at [**FirstEver Technology**](https://www.firstever.tech/), I help small a
 
 ### 🆕 15/12/2026 - New project: Strata AVX Installer - a 35B LLM on a 13-year-old CPU
 
-The official Strata engine needs AVX2, so I built an installer for older CPUs that only have AVX. One script compiles the engine for AVX + NVIDIA CUDA, downloads the models, creates desktop shortcuts and adds a tray menu with a built-in benchmark and one-click updates. On my 2013 Xeon E5-1680 v2 with an RTX 4070 Ti, Qwen4-35B-A3B generates about 125 tokens/s at 64K context and 111 tokens/s at 256K; even a 1M-token context still runs at 39 tokens/s. The full measurements are in the README. 👉 [Link](https://github.com/FirstEverTech/Strata-AVX-Installer)
+The official Strata engine needs AVX2, so I built an installer for older CPUs that only have AVX. One script compiles the engine for AVX + NVIDIA CUDA, downloads the models, creates desktop shortcuts and adds a tray menu with a built-in benchmark and one-click updates. On my 2013 Xeon E5-1680 v2 with an RTX 4070 Ti, Qwen4-35B-A3B generates over 110 tokens/s even at 256K context. The full measurements are in the README. 👉 [Link](https://github.com/FirstEverTech/Strata-AVX-Installer)
 
 [![Strata AVX Installer - speed vs context window](https://github.com/user-attachments/assets/29a3baf8-b630-4e50-8cce-e778f297628c)](https://github.com/FirstEverTech/Strata-AVX-Installer)
 
@@ -188,7 +188,7 @@ I specialize in Windows deployment, driver automation, hardware compatibility, M
     </td>
     <td width="70%" style="border: none; vertical-align: top; padding: 0px 0;">
       <strong>Strata AVX Installer (2026)</strong><br>
-      Built a Windows installer that runs a 35B-parameter LLM locally on CPUs that have AVX but not AVX2. The official Strata engine requires AVX2, so my script compiles it for AVX + NVIDIA CUDA, downloads and prepares the models and adds a tray menu with a built-in benchmark and one-click updates. On my 2013 Xeon with an RTX 4070 Ti, Qwen4-35B-A3B generates about 125 tokens/s at 64K context, and still 39 tokens/s at 1M.
+Built a Windows installer that runs a 35B-parameter LLM locally on CPUs that have AVX but not AVX2. The official Strata engine requires AVX2, so my script compiles it for AVX + NVIDIA CUDA, downloads and prepares the models and adds a tray menu with a built-in benchmark and one-click updates. On my 2013 Xeon with an RTX 4070 Ti, Qwen4-35B-A3B generates over 110 tokens/s at 256K context.
     </td>
   </tr>
     <!-- Universal Windows Wallpaper Changer (2026) -->
