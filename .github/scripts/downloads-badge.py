@@ -9,6 +9,7 @@ REPOS = [
     "Universal-Intel-Chipset-Updater",
     "Universal-Intel-WiFi-BT-Updater",
     "Universal-Windows-Wallpaper-Changer",
+    "Strata-AVX-Installer",
 ]
 
 # Releases that are NOT counted as downloads (keep in sync with
@@ -126,6 +127,7 @@ ALIAS = {
     "Universal-Intel-Chipset-Updater": "Rep1",
     "Universal-Intel-WiFi-BT-Updater": "Rep2",
     "Universal-Windows-Wallpaper-Changer": "Rep3",
+    "Strata-AVX-Installer": "Rep4",
 }
 try:
     import json

@@ -2,7 +2,7 @@
 """
 Stats SVG generator — FirstEverTech profile
 Outputs:
-  assets/github-downloads.svg    – Rep1/Rep2/Rep3 + Total, release + mention markers, stats
+  assets/github-downloads.svg    – Rep1/Rep2/Rep3/Rep4 + Total, release + mention markers, stats
   assets/psgallery-downloads.svg – Rep1/Rep2, release + mention markers, stats
   assets/stars.svg               – daily stars total, stats
   assets/followers.svg           – daily follower delta, stats
@@ -33,6 +33,7 @@ REPOS = {
     "Rep1": "FirstEverTech/Universal-Intel-Chipset-Updater",
     "Rep2": "FirstEverTech/Universal-Intel-WiFi-BT-Updater",
     "Rep3": "FirstEverTech/Universal-Windows-Wallpaper-Changer",
+    "Rep4": "FirstEverTech/Strata-AVX-Installer",
 }
 
 # Releases that are NOT counted as downloads. Empty = everything is counted,
@@ -62,6 +63,7 @@ REP_COLORS = {
     "Rep1":    "#1a73e8",      # granatowy
     "Rep2":    "#3fb950",      # zielony
     "Rep3":    "#a371f7",      # fioletowy
+    "Rep4":    "#a371f7",      # fioletowy
     "Total":   "#e3b341",      # żółty (przerywana)
     "Average": "#ff6b6b",      # różowy (kropkowana)
 }
@@ -141,7 +143,23 @@ def save_history(h: dict):
     HISTORY_FILE.parent.mkdir(parents=True, exist_ok=True)
     HISTORY_FILE.write_text(json.dumps(h, indent=2))
 
+def rebase_stars_for_new_repos(h: dict):
+    """A repo seen for the first time brings its existing stars into stars_total.
+    Shift the recorded history by that amount, otherwise they show up as a one-day spike."""
+    seen = {a for day in h.values() for a in day.get("gh_downloads", {})}
+    if not seen:
+        return
+    for alias, full in REPOS.items():
+        if alias in seen:
+            continue
+        base = gh(f"/repos/{full}")["stargazers_count"]
+        for day in h.values():
+            if "stars_total" in day:
+                day["stars_total"] += base
+        print(f"[INFO] new repo {alias} ({full}): stars_total history shifted by +{base}")
+
 def take_snapshot(h: dict) -> dict:
+    rebase_stars_for_new_repos(h)
     followers   = fetch_followers()
     stars       = fetch_stars_total()
     gh_dl       = {alias: fetch_repo_downloads(full, EXCLUDE_RELEASE_TAGS.get(alias))
