@@ -63,7 +63,7 @@ REP_COLORS = {
     "Rep1":    "#1a73e8",      # granatowy
     "Rep2":    "#3fb950",      # zielony
     "Rep3":    "#a371f7",      # fioletowy
-    "Rep4":    "#a371f7",      # fioletowy
+    "Rep4":    "#d62728",      # czerwony
     "Total":   "#e3b341",      # żółty (przerywana)
     "Average": "#ff6b6b",      # różowy (kropkowana)
 }
