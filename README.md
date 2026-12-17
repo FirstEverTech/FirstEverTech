@@ -83,7 +83,7 @@ A user on the upstream Strata tracker noted that Magnitude needs zero compilatio
 
 Live generation of a simple “Hi!” took **~0.6 s** on Strata versus **~5.3 s** on Magnitude. Longer prompts showed the same gap (~3–4× faster sustained throughput with comparable response quality), keeping Strata right around the **~120 t/s** mark typical of popular cloud models — locally, on a 2013 AVX CPU.
 
-![Strata AVX vs Magnitude](https://github.com/FirstEverTech/Strata-AVX-Installer/blob/main/assets/News_Benchmark.jpg)
+[![Strata AVX vs Magnitude](https://github.com/FirstEverTech/Strata-AVX-Installer/blob/main/assets/News_Benchmark.jpg)](https://github.com/FirstEverTech/Strata-AVX-Installer)
 
 Magnitude wins on pure convenience (download → run). Strata wins hard on raw speed when compiled specifically for AVX + CUDA — which is exactly why this installer exists. Full write-up: [English](https://github.com/FirstEverTech/Strata-AVX-Installer/blob/main/docs/STRATA-AVX-VS-MAGNITUDE_EN_2026.md) · [Polish](https://github.com/FirstEverTech/Strata-AVX-Installer/blob/main/docs/STRATA-AVX-VS-MAGNITUDE_PL_2026.md). Raw data & community results → [Issue #1](https://github.com/FirstEverTech/Strata-AVX-Installer/issues/1)
 
