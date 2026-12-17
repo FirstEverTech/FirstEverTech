@@ -87,7 +87,7 @@ Live generation of a simple “Hi!” took ~0.6 s on Strata versus ~5.3 s on Mag
 
 ![Strata AVX vs Magnitude](https://github.com/FirstEverTech/Strata-AVX-Installer/blob/main/assets/News_Benchmark.jpg)
 
-Magnitude wins on pure convenience (download → run). Strata wins hard on raw speed when the engine is compiled specifically for AVX + CUDA — which is exactly why this installer exists. Full write-up: [English](docs/STRATA-AVX-VS-MAGNITUDE_EN_2026.md) · [Polish](docs/STRATA-AVX-VS-MAGNITUDE_PL_2026.md). Raw data & community results → [Issue #1](https://github.com/FirstEverTech/Strata-AVX-Installer/issues/1)
+Magnitude wins on pure convenience (download → run). Strata wins hard on raw speed when the engine is compiled specifically for AVX + CUDA — which is exactly why this installer exists. Full write-up: [English](https://github.com/FirstEverTech/Strata-AVX-Installer/blob/main/docs/STRATA-AVX-VS-MAGNITUDE_EN_2026.md) · [Polish](https://github.com/FirstEverTech/Strata-AVX-Installer/blob/main/docs/STRATA-AVX-VS-MAGNITUDE_PL_2026.md). Raw data & community results → [Issue #1](https://github.com/FirstEverTech/Strata-AVX-Installer/issues/1)
 
 ### 🆕 15/12/2026 - New project: Strata AVX Installer - a 35B LLM on a 13-year-old CPU
 
