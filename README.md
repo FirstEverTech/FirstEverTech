@@ -72,6 +72,23 @@ Based at [**FirstEver Technology**](https://www.firstever.tech/), I help small a
 
 <sub>Short updates from the workshop — newest first.</sub>
 
+### 🆕 17 Dec 2026 - Head-to-head: Strata AVX vs Magnitude on identical hardware
+
+A user on the upstream Strata tracker mentioned that Magnitude needs zero compilation and “just works.” Fair point — so I installed Magnitude 0.3.36 on the exact same machine that already runs Strata AVX and ran a controlled comparison.
+
+Same hardware, same weights, same context:
+
+| Metric | Strata 0.2.33 | Magnitude 0.3.36 | Advantage |
+|---|---:|---:|---:|
+| Decode | **122.3 t/s** | 33.7 t/s | **3.63×** |
+| Prefill | **3867 t/s** | 2141 t/s | **1.81×** |
+
+Live generation of a simple “Hi!” took ~0.6 s on Strata versus ~5.3 s on Magnitude. Longer prompts showed the same gap — roughly 3–4× higher sustained throughput with Strata.
+
+![Strata AVX vs Magnitude](https://github.com/FirstEverTech/Strata-AVX-Installer/blob/main/assets/News_Benchmark.jpg)
+
+Magnitude wins on pure convenience (download → run). Strata wins hard on raw speed when the engine is compiled specifically for AVX + CUDA — which is exactly why this installer exists. Full write-up: [English](docs/STRATA-AVX-VS-MAGNITUDE_EN_2026.md) · [Polish](docs/STRATA-AVX-VS-MAGNITUDE_PL_2026.md). Raw data & community results → [Issue #1](https://github.com/FirstEverTech/Strata-AVX-Installer/issues/1)
+
 ### 🆕 15/12/2026 - New project: Strata AVX Installer - a 35B LLM on a 13-year-old CPU
 
 The official Strata engine needs AVX2, so I built an installer for older CPUs that only have AVX. One script compiles the engine for AVX + NVIDIA CUDA, downloads the models, creates desktop shortcuts and adds a tray menu with a built-in benchmark and one-click updates. On my 2013 Xeon E5-1680 v2 with an RTX 4070 Ti, Qwen4-35B-A3B generates over 110 tokens/s even at 256K context. The full measurements are in the README. 👉 [Link](https://github.com/FirstEverTech/Strata-AVX-Installer)
@@ -102,6 +119,9 @@ In addition to free wallpapers selected with a filter from various online servic
 
 The latest database update now includes a new device, **PCI\VEN_8086&DEV_6E74** — and interestingly, there isn't a single mention of it anywhere online yet. It may be a new Intel Bluetooth 6.0 adapter, though that's only a guess at this point. What matters most is that if someone buys a new computer equipped with this card, my updater will install the latest drivers for it. The device is now listed in the **Supported PCI Devices** table of the Intel Bluetooth driver database. 👉 [intel-bt-driver-latest.md](https://github.com/FirstEverTech/Universal-Intel-WiFi-BT-Updater/blob/main/data/intel-bt-driver-latest.md)
 
+<details>
+<summary><strong>Show more…</strong></summary>
+
 ### 🆕 12/11/2026 - New 4K wallpapers in Universal Windows Wallpaper Changer
 
 In addition to free wallpapers selected with a filter from various online services, my tool now also includes my own wallpapers. I’m pleased to announce the first series of 30 photos in 4K quality and PNG format, taken on the island of Santorini. You can also use the filter to search for photos by phrase (1-3 words), e.g. Sunset, Architecture, Ship. I will add more photos from other locations in the future. 👉 [Link](https://github.com/FirstEverTech/Universal-Windows-Wallpaper-Changer)
@@ -112,9 +132,6 @@ In addition to free wallpapers selected with a filter from various online servic
 ### 🏆 07/11/2026 — Milestones: 200K+ downloads
 A quick moment to celebrate the FirstEverTech account's progress: we've just crossed **380 GitHub stars** and **200,000+ total downloads** across all projects. Thank you to everyone who starred, downloaded, tested and reported issues — it genuinely keeps these tools moving forward.
 If you'd like to support continued development, you can now do so via **Patreon**: [patreon.com/cw/FirstEverTech](https://www.patreon.com/cw/FirstEverTech) - every bit helps 🙏
-
-<details>
-<summary><strong>Show more…</strong></summary>
 
 ### 🔄 26/11/2026 — Intel Wi‑Fi & Bluetooth driver database updated
 I've just added new Intel Wireless Wi‑Fi and Bluetooth drivers to the updater database:
