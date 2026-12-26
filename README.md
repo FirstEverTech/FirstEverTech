@@ -70,7 +70,37 @@ Based at [**FirstEver Technology**](https://www.firstever.tech/), I help small a
 
 ## 📰 Latest News
 
-<sub>Short updates from the workshop — newest first.</sub>
+Short updates from the workshop — newest first.
+
+### 🆕 26 Dec 2026 - NemoChonk AVX1 kernel: 7.2× faster decode on CPUs without AVX2
+
+NemoChonk (Mistral 5) was leaving significant CPU performance on the table when running on older AVX-only processors. Although Strata reported selecting its AVX1 execution path, GGUF IQ quantization formats were actually falling back to scalar computation because the corresponding AVX1 vector kernels were missing.
+
+I implemented a dedicated AVX1 IQ kernel for the NemoChonk (`ncx`) engine, translating the existing AVX2 implementation while preserving its arithmetic. The solution uses pairs of 128-bit integer operations instead of AVX2's 256-bit integer instructions, eliminating the AVX2, FMA and F16C requirements.
+
+The results on the reference machine (`Xeon E5-1680 v2`, AVX-only + `RTX 4070 Ti` + `32 GB RAM`) using `NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-IQ2_XXS`:
+
+| **Metric** | **Scalar** | **AVX1 Kernel** | **Improvement** |
+| ---------- | ---------- | -------------- | --------------- |
+| Decode 1K | 4.0 t/s | **30.9 t/s** | **7.7×** |
+| Decode 8K | 3.9 t/s | **27.9 t/s** | **7.2×** |
+| Prefill 1K | 1273.6 t/s | 1316.2 t/s | +3% |
+| Prefill 8K | 1634.0 t/s | 1768.2 t/s | +8% |
+| Benchmark time | 207 s | **42 s** | **4.9× shorter** |
+
+The kernel covers IQ1_S, IQ1_M, IQ2_XXS, IQ2_XS, IQ2_S, IQ3_XXS, IQ3_S, IQ4_XS, Q4_K and Q8_0. It also skips zero activation chunks, reducing unnecessary CPU work.
+
+Correctness was checked against both the scalar implementation and the AVX2 kernel using random inputs, dense and sparse activations, and multiple batch sizes. The AVX1 implementation closely matches AVX2, with relative L2 differences generally around 10⁻⁷.
+
+[![Strata AVX1 NemoChonk Kernel](https://github.com/FirstEverTech/Strata-AVX-Installer/blob/main/assets/News_NemoChonk_AVX1.png)](https://github.com/FirstEverTech/Strata-AVX-Installer)
+
+This is not a general 7× improvement for every model or CPU. The benchmark covers one reference PC and one quick run per configuration. The improvement applies specifically to NemoChonk's `ncx` CPU expert execution path; the Qwen4 engine already has AVX1 kernels and does not benefit from this addition.
+
+The important result: older AVX-only CPUs can now execute these NemoChonk IQ kernels using vectorized integer operations instead of falling back to scalar code.
+
+Full technical write-up: [English](https://github.com/FirstEverTech/Strata-AVX-Installer/blob/main/docs/NEMOCHONK_AVX1_KERNEL_EN.md) · [Polish](https://github.com/FirstEverTech/Strata-AVX-Installer/blob/main/docs/NEMOCHONK_AVX1_KERNEL_PL.md).
+
+Raw benchmark data and community results → [Issue #1](https://github.com/FirstEverTech/Strata-AVX-Installer/issues/1)
 
 ### 🆕 17 Dec 2026 - Head-to-head: Strata AVX vs Magnitude on identical hardware
 
@@ -107,6 +137,9 @@ In general, Arrow Lake systems should receive this INF automatically through Win
 
 *The Universal Intel Chipset Device Updater will include this INF as soon as Intel makes it available through its official chipset software distribution.*
 
+<details>
+<summary><strong>Show more…</strong></summary>
+
 ### 🆕 21/11/2026 - New Christmas 4K wallpapers in Universal Windows Wallpaper Changer
 
 In addition to free wallpapers selected with a filter from various online services, my tool now also includes my own wallpapers. I'm pleased to announce a new series of 11 Christmas-themed photos in 4K quality and PNG format, taken in a British pub. You can also use the filter to search for photos by phrase (1-3 words), e.g. Christmas, Tree, Decoration, Lights, English, Pub. I will add more photos from other locations in the future. 👉 [Link](https://github.com/FirstEverTech/Universal-Windows-Wallpaper-Changer)
@@ -116,9 +149,6 @@ In addition to free wallpapers selected with a filter from various online servic
 ### 🆕 17/11/2026 — Unknown PCI device DEV_6E74 added to Intel Bluetooth driver database
 
 The latest database update now includes a new device, **PCI\VEN_8086&DEV_6E74** — and interestingly, there isn't a single mention of it anywhere online yet. It may be a new Intel Bluetooth 6.0 adapter, though that's only a guess at this point. What matters most is that if someone buys a new computer equipped with this card, my updater will install the latest drivers for it. The device is now listed in the **Supported PCI Devices** table of the Intel Bluetooth driver database. 👉 [intel-bt-driver-latest.md](https://github.com/FirstEverTech/Universal-Intel-WiFi-BT-Updater/blob/main/data/intel-bt-driver-latest.md)
-
-<details>
-<summary><strong>Show more…</strong></summary>
 
 ### 🆕 12/11/2026 - New 4K wallpapers in Universal Windows Wallpaper Changer
 
