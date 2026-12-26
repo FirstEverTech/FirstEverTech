@@ -36,7 +36,7 @@
 
 I combine 15+ years of IT experience with strategic thinking and hands-on engineering. From business analysis and IT architecture to automation, software development and complex troubleshooting, I turn problems into practical, working solutions.
 
-I don't just advise — I design, build, implement and maintain. My independently developed open-source tools have exceeded 200,000 downloads, including the Universal Intel Chipset Device Updater. I believe in end-to-end ownership, technical excellence and measurable results.
+I don't just advise - I design, build, implement and maintain. My independently developed open-source tools have exceeded 200,000 downloads, including the Universal Intel Chipset Device Updater. I believe in end-to-end ownership, technical excellence and measurable results.
 
 > *“One person, team-level results. From strategy to execution.”*
 
@@ -44,7 +44,7 @@ I don't just advise — I design, build, implement and maintain. My independentl
 <p align="center"><sub>Rep1 = <a href="https://github.com/FirstEverTech/Universal-Intel-Chipset-Updater">Universal Intel Chipset Updater</a> &nbsp;|&nbsp; Rep2 = <a href="https://github.com/FirstEverTech/Universal-Intel-WiFi-BT-Updater">Universal Intel WiFi & BT Updater</a> &nbsp;|&nbsp; Rep3 = <a href="https://github.com/FirstEverTech/Universal-Windows-Wallpaper-Changer">Universal Windows Wallpaper Changer</a> &nbsp;|&nbsp; Rep4 = <a href="https://github.com/FirstEverTech/Strata-AVX-Installer">Strata AVX Installer</a> &nbsp;·&nbsp; R = Release &nbsp;·&nbsp; M = Media Mention</sub></p>
 
 <div align="center">  
-⚠️ The stats graph was introduced mid-project — a full month of data is needed for accurate averages.
+⚠️ The stats graph was introduced mid-project - a full month of data is needed for accurate averages.
 
 ---
 <div align="left">
@@ -70,7 +70,7 @@ Based at [**FirstEver Technology**](https://www.firstever.tech/), I help small a
 
 ## 📰 Latest News
 
-Short updates from the workshop — newest first.
+Short updates from the workshop - newest first.
 
 ### 🆕 26 Dec 2026 - NemoChonk AVX1 kernel: 7.2× faster decode on CPUs without AVX2
 
@@ -102,31 +102,31 @@ Full technical write-up: [English](https://github.com/FirstEverTech/Strata-AVX-I
 
 Raw benchmark data and community results → [Issue #1](https://github.com/FirstEverTech/Strata-AVX-Installer/issues/1)
 
-### 🔄 25/12/2026 — Intel Wi‑Fi & Bluetooth driver database updated
+### 🔄 25/12/2026 - Intel Wi‑Fi & Bluetooth driver database updated
 I've just added new Intel Wireless Wi‑Fi and Bluetooth drivers to the updater database:
 
-- **Intel Bluetooth Drivers 24.100.0.4** (17/12/2026) — [intel-bt-driver-latest.md](https://github.com/FirstEverTech/Universal-Intel-WiFi-BT-Updater/blob/main/data/intel-bt-driver-latest.md)
-- **Intel Wi‑Fi Drivers 24.100.0.3** (10/12/2026) — [intel-wifi-driver-latest.md](https://github.com/FirstEverTech/Universal-Intel-WiFi-BT-Updater/blob/main/data/intel-wifi-driver-latest.md)
+- **Intel Bluetooth Drivers 24.100.0.4** (17/12/2026) - [intel-bt-driver-latest.md](https://github.com/FirstEverTech/Universal-Intel-WiFi-BT-Updater/blob/main/data/intel-bt-driver-latest.md)
+- **Intel Wi‑Fi Drivers 24.100.0.3** (10/12/2026) - [intel-wifi-driver-latest.md](https://github.com/FirstEverTech/Universal-Intel-WiFi-BT-Updater/blob/main/data/intel-wifi-driver-latest.md)
 
-The **Universal Intel Wi‑Fi & Bluetooth Drivers Updater** code itself remains unchanged — this is a database-only update, so existing installations will pick up the new entries on the next check.
+The **Universal Intel Wi‑Fi & Bluetooth Drivers Updater** code itself remains unchanged - this is a database-only update, so existing installations will pick up the new entries on the next check.
 
-### 📰 26/11/2026 — Introducing the Latest News section
-I've added this **Latest News** section to the README so you can quickly follow what's new — driver database updates, new releases, project milestones, and upcoming tools — all in one place. Newest posts appear first; older ones are tucked under **Show more…** below.
+### 📰 26/11/2026 - Introducing the Latest News section
+I've added this **Latest News** section to the README so you can quickly follow what's new - driver database updates, new releases, project milestones, and upcoming tools - all in one place. Newest posts appear first; older ones are tucked under **Show more…** below.
 
 ### 🆕 17 Dec 2026 - Head-to-head: Strata AVX vs Magnitude on identical hardware
 
-A user on the upstream Strata tracker noted that Magnitude needs zero compilation and “just works.” Fair point — so I installed Magnitude 0.3.36 on the exact same rig running Strata AVX (`Xeon E5-1680 v2`, AVX-only + `RTX 4070 Ti` + `32 GB DDR3`) and tested the identical `Qwen4-35B-A3B (UD-IQ4_XS)` model at 128K context (8K benchmark prompt):
+A user on the upstream Strata tracker noted that Magnitude needs zero compilation and “just works.” Fair point - so I installed Magnitude 0.3.36 on the exact same rig running Strata AVX (`Xeon E5-1680 v2`, AVX-only + `RTX 4070 Ti` + `32 GB DDR3`) and tested the identical `Qwen4-35B-A3B (UD-IQ4_XS)` model at 128K context (8K benchmark prompt):
 
 | Metric | Strata 0.2.33 | Magnitude 0.3.36 | Advantage |
 |---|---:|---:|---:|
 | Decode | **122.3 t/s** | 33.7 t/s | **3.63×** |
 | Prefill | **3867.3 t/s** | 2141.0 t/s | **1.81×** |
 
-Live generation of a simple “Hi!” took **~0.6 s** on Strata versus **~5.3 s** on Magnitude. Longer prompts showed the same gap (~3–4× faster sustained throughput with comparable response quality), keeping Strata right around the **~120 t/s** mark typical of popular cloud models — locally, on a 2013 AVX CPU.
+Live generation of a simple “Hi!” took **~0.6 s** on Strata versus **~5.3 s** on Magnitude. Longer prompts showed the same gap (~3–4× faster sustained throughput with comparable response quality), keeping Strata right around the **~120 t/s** mark typical of popular cloud models - locally, on a 2013 AVX CPU.
 
 [![Strata AVX vs Magnitude](https://github.com/FirstEverTech/Strata-AVX-Installer/blob/main/assets/News_Benchmark.jpg)](https://github.com/FirstEverTech/Strata-AVX-Installer)
 
-Magnitude wins on pure convenience (download → run). Strata wins hard on raw speed when compiled specifically for AVX + CUDA — which is exactly why this installer exists. Full write-up: [English](https://github.com/FirstEverTech/Strata-AVX-Installer/blob/main/docs/STRATA-AVX-VS-MAGNITUDE_EN_2026.md) · [Polish](https://github.com/FirstEverTech/Strata-AVX-Installer/blob/main/docs/STRATA-AVX-VS-MAGNITUDE_PL_2026.md). Raw data & community results → [Issue #1](https://github.com/FirstEverTech/Strata-AVX-Installer/issues/1)
+Magnitude wins on pure convenience (download → run). Strata wins hard on raw speed when compiled specifically for AVX + CUDA - which is exactly why this installer exists. Full write-up: [English](https://github.com/FirstEverTech/Strata-AVX-Installer/blob/main/docs/STRATA-AVX-VS-MAGNITUDE_EN_2026.md) · [Polish](https://github.com/FirstEverTech/Strata-AVX-Installer/blob/main/docs/STRATA-AVX-VS-MAGNITUDE_PL_2026.md). Raw data & community results → [Issue #1](https://github.com/FirstEverTech/Strata-AVX-Installer/issues/1)
 
 ### 🆕 15/12/2026 - New project: Strata AVX Installer - a 35B LLM on a 13-year-old CPU
 
@@ -157,9 +157,9 @@ In addition to free wallpapers selected with a filter from various online servic
 
 [![Christmas - new 4K wallpapers](https://raw.githubusercontent.com/FirstEverTech/FirstEverTech/main/Images/FET_02_Christmas.png)](https://github.com/FirstEverTech/Universal-Windows-Wallpaper-Changer)
 
-### 🆕 17/11/2026 — Unknown PCI device DEV_6E74 added to Intel Bluetooth driver database
+### 🆕 17/11/2026 - Unknown PCI device DEV_6E74 added to Intel Bluetooth driver database
 
-The latest database update now includes a new device, **PCI\VEN_8086&DEV_6E74** — and interestingly, there isn't a single mention of it anywhere online yet. It may be a new Intel Bluetooth 6.0 adapter, though that's only a guess at this point. What matters most is that if someone buys a new computer equipped with this card, my updater will install the latest drivers for it. The device is now listed in the **Supported PCI Devices** table of the Intel Bluetooth driver database. 👉 [intel-bt-driver-latest.md](https://github.com/FirstEverTech/Universal-Intel-WiFi-BT-Updater/blob/main/data/intel-bt-driver-latest.md)
+The latest database update now includes a new device, **PCI\VEN_8086&DEV_6E74** - and interestingly, there isn't a single mention of it anywhere online yet. It may be a new Intel Bluetooth 6.0 adapter, though that's only a guess at this point. What matters most is that if someone buys a new computer equipped with this card, my updater will install the latest drivers for it. The device is now listed in the **Supported PCI Devices** table of the Intel Bluetooth driver database. 👉 [intel-bt-driver-latest.md](https://github.com/FirstEverTech/Universal-Intel-WiFi-BT-Updater/blob/main/data/intel-bt-driver-latest.md)
 
 ### 🆕 12/11/2026 - New 4K wallpapers in Universal Windows Wallpaper Changer
 
@@ -168,20 +168,20 @@ In addition to free wallpapers selected with a filter from various online servic
 
 [![Santorini - new 4K wallpapers](https://raw.githubusercontent.com/FirstEverTech/FirstEverTech/main/Images/FET_01_Santorini.png)](https://github.com/FirstEverTech/Universal-Windows-Wallpaper-Changer)
 
-### 🏆 07/11/2026 — Milestones: 200K+ downloads
-A quick moment to celebrate the FirstEverTech account's progress: we've just crossed **380 GitHub stars** and **200,000+ total downloads** across all projects. Thank you to everyone who starred, downloaded, tested and reported issues — it genuinely keeps these tools moving forward.
+### 🏆 07/11/2026 - Milestones: 200K+ downloads
+A quick moment to celebrate the FirstEverTech account's progress: we've just crossed **380 GitHub stars** and **200,000+ total downloads** across all projects. Thank you to everyone who starred, downloaded, tested and reported issues - it genuinely keeps these tools moving forward.
 If you'd like to support continued development, you can now do so via **Patreon**: [patreon.com/cw/FirstEverTech](https://www.patreon.com/cw/FirstEverTech) - every bit helps 🙏
 
-### 🔄 26/11/2026 — Intel Wi‑Fi & Bluetooth driver database updated
+### 🔄 26/11/2026 - Intel Wi‑Fi & Bluetooth driver database updated
 I've just added new Intel Wireless Wi‑Fi and Bluetooth drivers to the updater database:
 
-- **Intel Bluetooth Drivers 24.90.0.3** (28/10/2026) — [intel-bt-driver-latest.md](https://github.com/FirstEverTech/Universal-Intel-WiFi-BT-Updater/blob/main/intel-bt-driver-latest.md)
-- **Intel Wi‑Fi Drivers 24.90.0.3** (25/10/2026) — [intel-wifi-driver-latest.md](https://github.com/FirstEverTech/Universal-Intel-WiFi-BT-Updater/blob/main/intel-wifi-driver-latest.md)
+- **Intel Bluetooth Drivers 24.90.0.3** (28/10/2026) - [intel-bt-driver-latest.md](https://github.com/FirstEverTech/Universal-Intel-WiFi-BT-Updater/blob/main/intel-bt-driver-latest.md)
+- **Intel Wi‑Fi Drivers 24.90.0.3** (25/10/2026) - [intel-wifi-driver-latest.md](https://github.com/FirstEverTech/Universal-Intel-WiFi-BT-Updater/blob/main/intel-wifi-driver-latest.md)
 
-The **Universal Intel Wi‑Fi & Bluetooth Drivers Updater** code itself remains unchanged — this is a database-only update, so existing installations will pick up the new entries on the next check.
+The **Universal Intel Wi‑Fi & Bluetooth Drivers Updater** code itself remains unchanged - this is a database-only update, so existing installations will pick up the new entries on the next check.
 
-### 📰 26/11/2026 — Introducing the Latest News section
-I've added this **Latest News** section to the README so you can quickly follow what's new — driver database updates, new releases, project milestones, and upcoming tools — all in one place. Newest posts appear first; older ones are tucked under **Show more…** below.
+### 📰 26/11/2026 - Introducing the Latest News section
+I've added this **Latest News** section to the README so you can quickly follow what's new - driver database updates, new releases, project milestones, and upcoming tools - all in one place. Newest posts appear first; older ones are tucked under **Show more…** below.
 
 </details>
 
@@ -189,13 +189,13 @@ I've added this **Latest News** section to the README so you can quickly follow 
 
 ## 💖 Support This Author
 
-All tools are free and open-source — maintained by a single developer.  
-If these tools saved you time or kept hardware updated — consider supporting development.
+All tools are free and open-source - maintained by a single developer.  
+If these tools saved you time or kept hardware updated - consider supporting development.
 
 [![Patreon](https://img.shields.io/badge/Patreon-Patron-F96854?style=for-the-badge&logo=patreon)](https://www.patreon.com/c/firstevertech/membership)[![GitHub Sponsors](https://img.shields.io/badge/GitHub-Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors)](https://github.com/sponsors/FirstEverTech)[![PayPal](https://img.shields.io/badge/PayPal-Donate-00457C?style=for-the-badge&logo=paypal)](https://www.paypal.com/donate/?hosted_button_id=48VGDSCNJAPTJ)[![Buy Me a Coffee](https://img.shields.io/badge/Coffee-Donate-FFDD00?style=for-the-badge&logo=buymeacoffee)](https://buymeacoffee.com/firstevertech)[![Ko-fi](https://img.shields.io/badge/Ko--fi-Donate-FF5E5B?style=for-the-badge&logo=kofi)](https://ko-fi.com/firstever)
 
 ## 🏢 Sponsors
-*No sponsors yet — [be the first and add your company ad!](https://www.patreon.com/c/firstevertech/membership)*
+*No sponsors yet - [be the first and add your company ad!](https://www.patreon.com/c/firstevertech/membership)*
 
 ## ❤️ Supporters
 
@@ -294,7 +294,7 @@ Built a Windows installer that runs a 35B-parameter LLM locally on CPUs that hav
     </td>
     <td width="70%" style="border: none; vertical-align: top; padding: 0px 0;">
       <strong>Universal Intel Chipset Device Updater (2025)</strong><br>
-      Built an advanced, security‑focused tool that automatically detects your Intel hardware and installs the latest official chipset INF files with enterprise‑grade safety measures. Intel's official Chipset Device Software has evolved over 25 years into a complex, bloated package. My tool simplifies the process by automatically detecting and installing only the INF files your system actually needs — nothing more, nothing less.
+      Built an advanced, security‑focused tool that automatically detects your Intel hardware and installs the latest official chipset INF files with enterprise‑grade safety measures. Intel's official Chipset Device Software has evolved over 25 years into a complex, bloated package. My tool simplifies the process by automatically detecting and installing only the INF files your system actually needs - nothing more, nothing less.
     </td>
   </tr>
   <!-- NVIDIA Smooth Motion – First YouTube demonstration (2025) -->
@@ -317,7 +317,7 @@ Built a Windows installer that runs a 35B-parameter LLM locally on CPUs that hav
     </td>
     <td width="70%" style="border: none; vertical-align: top; padding: 0px 0;">
       <strong>Universal Intel Wi‑Fi & Bluetooth Drivers Updater (2025)</strong><br>
-      Built a security‑focused tool that automatically detects your Intel wireless hardware and installs the latest official Wi‑Fi and Bluetooth drivers with enterprise‑grade safety measures. Intel distributes Wi‑Fi and Bluetooth drivers as large CAB packages — but your system only needs the version that matches your specific adapter. My tool automatically identifies your hardware and installs the correct driver package from official sources.
+      Built a security‑focused tool that automatically detects your Intel wireless hardware and installs the latest official Wi‑Fi and Bluetooth drivers with enterprise‑grade safety measures. Intel distributes Wi‑Fi and Bluetooth drivers as large CAB packages - but your system only needs the version that matches your specific adapter. My tool automatically identifies your hardware and installs the correct driver package from official sources.
     </td>
   </tr>
   <!-- RTX 4000 DLSS 4 Multi Frame Generation Research (2025) -->
@@ -446,4 +446,4 @@ Built a Windows installer that runs a 35B-parameter LLM locally on CPUs that hav
 > 
 > While I strive for accuracy, security, and reliability, **you assume full responsibility** for verifying compatibility and functionality in your specific environment. Always cross-check critical updates, patches, or system modifications through **official vendor channels** before deployment in production.  
 > 
-> I believe in full transparency—source code, methodologies, and supporting databases (where applicable) are open for community review, auditing, and contributions.
+> I believe in full transparency-source code, methodologies, and supporting databases (where applicable) are open for community review, auditing, and contributions.
