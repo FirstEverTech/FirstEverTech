@@ -102,6 +102,17 @@ Full technical write-up: [English](https://github.com/FirstEverTech/Strata-AVX-I
 
 Raw benchmark data and community results → [Issue #1](https://github.com/FirstEverTech/Strata-AVX-Installer/issues/1)
 
+### 🔄 25/12/2026 — Intel Wi‑Fi & Bluetooth driver database updated
+I've just added new Intel Wireless Wi‑Fi and Bluetooth drivers to the updater database:
+
+- **Intel Bluetooth Drivers 24.100.0.4** (17/12/2026) — [intel-bt-driver-latest.md](https://github.com/FirstEverTech/Universal-Intel-WiFi-BT-Updater/blob/main/data/intel-bt-driver-latest.md)
+- **Intel Wi‑Fi Drivers 24.100.0.3** (10/12/2026) — [intel-wifi-driver-latest.md](https://github.com/FirstEverTech/Universal-Intel-WiFi-BT-Updater/blob/main/data/intel-wifi-driver-latest.md)
+
+The **Universal Intel Wi‑Fi & Bluetooth Drivers Updater** code itself remains unchanged — this is a database-only update, so existing installations will pick up the new entries on the next check.
+
+### 📰 26/11/2026 — Introducing the Latest News section
+I've added this **Latest News** section to the README so you can quickly follow what's new — driver database updates, new releases, project milestones, and upcoming tools — all in one place. Newest posts appear first; older ones are tucked under **Show more…** below.
+
 ### 🆕 17 Dec 2026 - Head-to-head: Strata AVX vs Magnitude on identical hardware
 
 A user on the upstream Strata tracker noted that Magnitude needs zero compilation and “just works.” Fair point — so I installed Magnitude 0.3.36 on the exact same rig running Strata AVX (`Xeon E5-1680 v2`, AVX-only + `RTX 4070 Ti` + `32 GB DDR3`) and tested the identical `Qwen4-35B-A3B (UD-IQ4_XS)` model at 128K context (8K benchmark prompt):
