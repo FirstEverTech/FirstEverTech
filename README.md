@@ -72,6 +72,20 @@ Based at [**FirstEver Technology**](https://www.firstever.tech/), I help small a
 
 Short updates from the workshop - newest first.
 
+### ⚠️ 01 Jan 2027 - Qwen4 35B A3B Compatibility Issue with Strata v0.2.47+
+
+After updating the Strata engine to **v0.2.47 or newer**, the **Qwen4 35B A3B** models will stop working due to a compatibility issue.
+I am currently working on a compatibility patch, which is scheduled for inclusion in **Strata AVX 2027.01.0010**.
+Until the patch is released, if you encounter an error when launching Qwen4 models, please downgrade the Strata engine to **v0.2.46** by running the installer with the following parameter:
+
+```powershell
+.\strata-avx-installer.ps1 -StrataVersion 0.2.46
+```
+
+After downgrading, you **must reinstall all previously installed models** using installer option **[R]**.
+
+This is a temporary workaround. The compatibility issue will be addressed in the upcoming Strata AVX release.
+
 ### 🆕 26 Dec 2026 - NemoChonk AVX1 kernel: 7.2× faster decode on CPUs without AVX2
 
 NemoChonk (Mistral 5) was leaving significant CPU performance on the table when running on older AVX-only processors. Although Strata reported selecting its AVX1 execution path, GGUF IQ quantization formats were actually falling back to scalar computation because the corresponding AVX1 vector kernels were missing.
