@@ -83,7 +83,6 @@ Until the patch is released, if you encounter an error when launching Qwen4 mode
 ```
 
 After downgrading, you **must reinstall all previously installed models** using installer option **[R]**.
-
 This is a temporary workaround. The compatibility issue will be addressed in the upcoming Strata AVX release.
 
 ### 🆕 26 Dec 2026 - NemoChonk AVX1 kernel: 7.2× faster decode on CPUs without AVX2
