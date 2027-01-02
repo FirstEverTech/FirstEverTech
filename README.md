@@ -72,6 +72,13 @@ Based at [**FirstEver Technology**](https://www.firstever.tech/), I help small a
 
 Short updates from the workshop - newest first.
 
+### 🆕 02 Jan 2027 - Strata AVX Installer v2027.01.0010 Hotfix + Strata AVX IQ Test v2.1.1
+
+- **Qwen4 starts again on a CPU without AVX2 with Strata 0.2.47 - 0.2.49.** 
+- **Community results of the **Strata AVX IQ Test** for local LLMs, 78 tasks, score 0-100.**
+
+[![Christmas - new 4K wallpapers](https://github.com/FirstEverTech/Strata-AVX-Installer/blob/main/assets/Strata_IQ_Test_2027.png?raw=true)](https://github.com/FirstEverTech/Strata-AVX-Installer/issues/3)
+
 ### ⚠️ 01 Jan 2027 - Qwen4 35B A3B Compatibility Issue with Strata v0.2.47+
 
 After updating the Strata engine to **v0.2.47 or newer**, the **Qwen4 35B A3B** models will stop working due to a compatibility issue.
@@ -83,7 +90,9 @@ Until the patch is released, if you encounter an error when launching Qwen4 mode
 ```
 
 After downgrading, you **must reinstall all previously installed models** using installer option **[R]**.
-This is a temporary workaround. The compatibility issue will be addressed in the upcoming Strata AVX release.
+This is a temporary workaround. The compatibility issue will be addressed in the upcoming Strata AVX release.  
+
+**Update (02 Jan 2027): It has been fixed in Strata AVX Installer v2027.01.0010!**
 
 ### 🆕 26 Dec 2026 - NemoChonk AVX1 kernel: 7.2× faster decode on CPUs without AVX2
 
